@@ -17,3 +17,7 @@ Not Discovery is also designed to help patients find doctors to assist them with
 * A welcome page for patients where they can see the last appointment they booked with a doctor 
 * Doctors have the ability to generate an appointment form on the platform.
 
+
+**For more information please see our project document:**
+https://github.com/1853416/SD-Semester2/blob/main/Project%20Document.pdf
+
