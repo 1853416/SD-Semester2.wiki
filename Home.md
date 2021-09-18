@@ -26,3 +26,6 @@ Not Discovery is also designed to help patients find doctors to assist them with
 **For more information please see our project document:**
 https://github.com/1853416/SD-Semester2/blob/main/Project%20Document.pdf
 
+
+**For more details and to track our progress, please see:**
+https://tree.taiga.io/project/kineta-mobile-patient-tracker/timeline
